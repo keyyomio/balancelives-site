@@ -1,3 +1,3 @@
 {"banner":{"enabled":true,"id":"autumn_2026","imageUrl":"https://balancelives.site/terrarium/banner_autumn_2026.png","endUtc":"2026-11-30T15:00:00Z","target":"event_collection"},
  "update":{"latestVersion":"1.0.9","minVersion":"1.0.0","storeUrl":"https://apps.apple.com/app/id6820779193"},
- "winterRewards":{"android":{"enabled":true,"id":"winter-rewards-01","minVersion":"1.0.23","startUtc":"2026-12-14T05:27:00Z","endUtc":"2027-01-14T05:27:00Z"}}}
+ "winterRewards":{"android":{"enabled":true,"id":"winter-rewards-01","minVersion":"1.0.23","startUtc":"2026-12-14T05:27:00Z","endUtc":"2027-01-14T05:27:00Z"},"ios":{"enabled":true,"id":"winter-rewards-01","minVersion":"1.0.20","startUtc":"2026-12-14T20:58:54Z","endUtc":"2027-01-14T20:58:54Z"}}}

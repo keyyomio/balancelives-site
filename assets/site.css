@@ -148,13 +148,6 @@ a.terrarium-store-btn span{font-family:Arial,sans-serif;font-size:16px;font-weig
     gap:7px;
     margin:0 0 8px;
   }
-  .janggi-phone-dots span,
-  .terrarium-phone-dots span{
-    width:7px;height:7px;border-radius:50%;
-    background:#c5cad8;opacity:.55;
-  }
-  .janggi-phone-dots span.is-active,
-  .terrarium-phone-dots span.is-active{background:#3445ef;opacity:1}
 }
 
 /* 마이 포켓 테라리움 — 4장을 2장씩 가로로 넘겨 보기 (장기판 카드와 높이 맞춤) */
@@ -180,16 +173,22 @@ a.terrarium-store-btn span{font-family:Arial,sans-serif;font-size:16px;font-weig
   gap:7px;
   margin:0 0 8px;
 }
-.terrarium-phone-dots span{
-  width:7px;height:7px;border-radius:50%;
-  background:#c5cad8;opacity:.55;
-}
-.terrarium-phone-dots span.is-active{background:#3445ef;opacity:1}
 @media(max-width:720px){
   .terrarium-phone{flex:0 0 78%;width:78%;max-width:78%}
 }
 
-.janggi-phone-dots span,
-.terrarium-phone-dots span{cursor:pointer;position:relative}
-.janggi-phone-dots span:after,
-.terrarium-phone-dots span:after{content:"";position:absolute;inset:-8px}
+
+.janggi-phone-dots[hidden],.terrarium-phone-dots[hidden],
+.janggi-phone-dots button[hidden],.terrarium-phone-dots button[hidden]{display:none}
+.janggi-phone-dots button,.terrarium-phone-dots button{
+  appearance:none; display:grid; place-items:center; width:44px; height:44px;
+  padding:0; border:0; border-radius:8px; background:transparent; cursor:pointer;
+}
+.janggi-phone-dots button::before,.terrarium-phone-dots button::before{
+  content:""; width:8px; height:8px; border-radius:50%; background:#666e82;
+}
+.janggi-phone-dots button[aria-current="true"]::before,
+.terrarium-phone-dots button[aria-current="true"]::before{background:#3445ef; width:15px; border-radius:8px}
+.janggi-phone-dots button:focus-visible,.terrarium-phone-dots button:focus-visible{
+  outline:2px solid #3445ef; outline-offset:-4px;
+}
